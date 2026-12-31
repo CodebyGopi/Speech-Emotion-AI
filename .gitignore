@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+dataset/
+dataset_backup/
+ravdess_temp/
+results/
+.vscode/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
